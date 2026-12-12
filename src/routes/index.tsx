@@ -98,7 +98,7 @@ function Home() {
           Music. Business. Opportunities.
         </p>
         <p className="text-amber-400 mt-6">
-          Official contact information coming soon.
+         For artist bookings, email lavereen2@gmail.com.
         </p>
       </section>
 
